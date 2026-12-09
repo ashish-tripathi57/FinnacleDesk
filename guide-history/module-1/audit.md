@@ -107,3 +107,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Done:** Wrote `call_gemini()` with 56 lines: inner helper with retry decorator, timing around it, exception handling that raises GeminiAPIError, extraction of reply and token counts. All tests pass: pytest 6 passed/1 skipped, ask.py returns reply with 86 tokens, check.py 7/7 PASS.
 **Decision:** Update guide-state.md and audit.md, then stage files and check for keys before commit
 
+## Finish, 2026-12-09T08:18:17Z
+**Student said:** "(commit instruction carried out)"
+**Done:** Updated audit.md and guide-state.md. Staged all changes. Key check printed nothing (no keys found). Committed "Module 1: the Gemini call" (7 files, 374 insertions). Working tree clean.
+**Decision:** Module 1 complete
+
